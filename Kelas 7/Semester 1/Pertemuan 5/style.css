@@ -1,0 +1,21 @@
+*{
+    padding:0px;
+    margin: 0px;
+ }
+body{
+    width: 100%;
+    text-align: center;
+}
+header { 
+    color: rgba(255, 255, 255, 0.779);
+    background-color: rgb(13, 77, 77);
+}
+main {
+  color: rgb(101, 5, 5);  
+  background-color: rgb(130, 252, 199);
+  height: 500px;
+}
+footer {
+    color: #096e19;
+    background-color: rgba(131, 131, 131, 0.413);
+}
